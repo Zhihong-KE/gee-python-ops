@@ -1,5 +1,5 @@
 ---
-name: gee-python-ops
+name: gee-python-skill
 description: Google Earth Engine Python API operations — task submission, status checking, Google Drive download, asset management, and upload workflows. Use when submitting GEE batch tasks, monitoring task queues, downloading results from Google Drive, managing GEE assets, or uploading local files to GEE.
 ---
 
