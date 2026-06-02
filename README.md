@@ -1,6 +1,6 @@
-# gee-python-ops
+# GEE
 
-A Claude Code / AI agent skill for **Google Earth Engine (GEE) Python API** operations.
+A Claude Code / Codex AI agent skill for **Google Earth Engine (GEE) Python API** operations.
 
 Covers the full GEE Python workflow: task submission, batch monitoring, Google Drive download, asset management, and asset upload — all from Python without opening the GEE web console.
 
